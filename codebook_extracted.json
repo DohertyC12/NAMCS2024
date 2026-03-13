@@ -1,0 +1,140 @@
+{
+  "PUF_ID": {
+    "item_number": "1",
+    "variable_name": "PUF_ID",
+    "description": "Unique visit\nidentifier on the\nPUF",
+    "codes": {
+      "_note": "Range from"
+    }
+  },
+  "HCID_S": {
+    "item_number": "2",
+    "variable_name": "HCID_S",
+    "description": "Scrambled health\ncenter ID",
+    "codes": {
+      "_note": "Range from"
+    }
+  },
+  "DAY": {
+    "item_number": "3",
+    "variable_name": "DAY",
+    "description": "Day of the week on\nwhich the\nencounter\noccurred",
+    "codes": {
+      "1": "Sunday",
+      "2": "Monday",
+      "3": "Tuesday",
+      "4": "Wednesday",
+      "5": "Thursday",
+      "6": "Friday",
+      "7": "Saturday"
+    }
+  },
+  "MONTH": {
+    "item_number": "4",
+    "variable_name": "MONTH",
+    "description": "Month in which the\nencounter\noccurred",
+    "codes": {
+      "1": "January",
+      "2": "February",
+      "3": "March",
+      "4": "April",
+      "5": "May",
+      "6": "June",
+      "7": "July",
+      "8": "August",
+      "9": "September",
+      "10": "October"
+    }
+  },
+  "YEAR": {
+    "item_number": "5",
+    "variable_name": "YEAR",
+    "description": "Survey year Numeric Numeric 2024 Year",
+    "codes": {}
+  },
+  "MARITAL": {
+    "item_number": "6",
+    "variable_name": "MARITAL",
+    "description": "Patient marital Character Character -9 = Missing status D = Divorced L = Legally Separated M = Married O = Other S = Single T = Domestic Partner U = Unmarried W = Widowed",
+    "codes": {}
+  },
+  "AGE": {
+    "item_number": "7",
+    "variable_name": "AGE",
+    "description": "Patient age in years Numeric Numeric . = Missing Values from 0-88 older",
+    "codes": {
+      "89": "89 years and"
+    }
+  },
+  "AGE_GROUP": {
+    "item_number": "8",
+    "variable_name": "AGE_GROUP",
+    "description": "Patient age group Numeric Factor -9 = Blank years more year old applicable",
+    "codes": {
+      "1": "Less than 18",
+      "2": "18-44 years",
+      "3": "45-64 years",
+      "4": "65 years or",
+      "9 AGE_U1_MONTH Age in months for Numeric Factor -9": "Missing",
+      "patients less than 1 -7": "Not"
+    }
+  },
+  "ETHNICITY": {
+    "item_number": "10",
+    "variable_name": "ETHNICITY",
+    "description": "Patient Hispanic Numeric Factor -9 = Missing Latino or Latino",
+    "codes": {
+      "ethnicity 1": "Hispanic or",
+      "2": "Not Hispanic"
+    }
+  },
+  "RACE": {
+    "item_number": "11",
+    "variable_name": "RACE",
+    "description": "Patient race Numeric Factor -9 = Missing",
+    "codes": {
+      "1": "Asian",
+      "2": "Black",
+      "3": "White",
+      "4": "Other"
+    }
+  },
+  "RACERETH": {
+    "item_number": "12",
+    "variable_name": "RACERETH",
+    "description": "Patient race and Numeric Factor -9 = Missing",
+    "codes": {
+      "Hispanic ethnicity 1": "White",
+      "2": "Black",
+      "3": "Hispanic",
+      "4": "Other"
+    }
+  },
+  "SEX": {
+    "item_number": "13",
+    "variable_name": "SEX",
+    "description": "Patient sex Numeric Factor -9 = Missing",
+    "codes": {
+      "1": "Male",
+      "2": "Female"
+    }
+  },
+  "VISWT": {
+    "item_number": "14",
+    "variable_name": "VISWT",
+    "description": "Visit level weight Numeric Numeric Range 0-999 Weight",
+    "codes": {}
+  },
+  "STRATUM_S": {
+    "item_number": "15",
+    "variable_name": "STRATUM_S",
+    "description": "Scrambled stratum Numeric Numeric Range 1-8 If using SAS SUDAAN of the HC survey procedures STRATUM_S must be numeric. https://www.cdc.gov/ files.html code truncated to 4 characters (no decimal)",
+    "codes": {
+      "16-45 DX1-DX30 Diagnosis #1- Character Character -9": "Missing ICD-10-CM,",
+      "Diagnosis #30 (ICD- A000 \u2013 Z998": "Diagnosis",
+      "46-75 DX_TYPE1- Diagnosis type #1- Numeric Factor -9": "Missing",
+      "DX_TYPE30 Diagnosis type #30 1": "Primary",
+      "2": "Not Primary"
+    }
+  }
+}

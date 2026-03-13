@@ -1,0 +1,262 @@
+ICD-10 Code,Category,Frequency in Data
+F552,Abuse of Non-Psychoactive Substances,2
+F553,Abuse of Non-Psychoactive Substances,5
+F558,Abuse of Non-Psychoactive Substances,4
+F101,Alcohol-Related Disorders,3913
+F102,Alcohol-Related Disorders,4441
+F109,Alcohol-Related Disorders,871
+F04,Amnestic Disorders,28
+F410,Anxiety Disorders,3393
+F411,Anxiety Disorders,22262
+F413,Anxiety Disorders,44
+F418,Anxiety Disorders,6724
+F419,Anxiety Disorders,24917
+F900,Attention-Deficit/Hyperactivity Disorder,3263
+F901,Attention-Deficit/Hyperactivity Disorder,243
+F902,Attention-Deficit/Hyperactivity Disorder,4941
+F908,Attention-Deficit/Hyperactivity Disorder,101
+F909,Attention-Deficit/Hyperactivity Disorder,6753
+F310,Bipolar Disorder,54
+F311,Bipolar Disorder,332
+F312,Bipolar Disorder,97
+F313,Bipolar Disorder,1388
+F314,Bipolar Disorder,241
+F315,Bipolar Disorder,189
+F316,Bipolar Disorder,893
+F317,Bipolar Disorder,359
+F318,Bipolar Disorder,1777
+F319,Bipolar Disorder,5454
+F23,Brief Psychotic Disorder,61
+F121,Cannabis-Related Disorders,2465
+F122,Cannabis-Related Disorders,1472
+F129,Cannabis-Related Disorders,1743
+F141,Cocaine-Related Disorders,1107
+F142,Cocaine-Related Disorders,676
+F149,Cocaine-Related Disorders,261
+F910,Conduct Disorders,7
+F911,Conduct Disorders,161
+F912,Conduct Disorders,31
+F913,Conduct Disorders,997
+F918,Conduct Disorders,180
+F919,Conduct Disorders,728
+F22,Delusional Disorder,339
+F940,Disorders of Social Functioning of Childhood,37
+F941,Disorders of Social Functioning of Childhood,27
+F942,Disorders of Social Functioning of Childhood,3
+F948,Disorders of Social Functioning of Childhood,9
+F949,Disorders of Social Functioning of Childhood,22
+F500,Eating Disorders,162
+F502,Eating Disorders,117
+F508,Eating Disorders,478
+F509,Eating Disorders,293
+F930,Emotional Disorders of Childhood,100
+F938,Emotional Disorders of Childhood,1849
+F939,Emotional Disorders of Childhood,34
+F640,Gender Identity Disorders,397
+F641,Gender Identity Disorders,9
+F642,Gender Identity Disorders,102
+F648,Gender Identity Disorders,6
+F649,Gender Identity Disorders,677
+F630,Habit and Impulse Disorders,62
+F631,Habit and Impulse Disorders,2
+F632,Habit and Impulse Disorders,7
+F633,Habit and Impulse Disorders,112
+F638,Habit and Impulse Disorders,257
+F639,Habit and Impulse Disorders,120
+F161,Hallucinogen-Related Disorders,48
+F162,Hallucinogen-Related Disorders,65
+F169,Hallucinogen-Related Disorders,7
+F181,Inhalant-Related Disorders,21
+F182,Inhalant-Related Disorders,7
+F189,Inhalant-Related Disorders,1
+F330,Major Depressive Disorder - Recurrent,3740
+F331,Major Depressive Disorder - Recurrent,12189
+F332,Major Depressive Disorder - Recurrent,3486
+F333,Major Depressive Disorder - Recurrent,968
+F334,Major Depressive Disorder - Recurrent,1981
+F338,Major Depressive Disorder - Recurrent,33
+F339,Major Depressive Disorder - Recurrent,3337
+F320,Major Depressive Disorder - Single Episode,1117
+F321,Major Depressive Disorder - Single Episode,2731
+F322,Major Depressive Disorder - Single Episode,1053
+F323,Major Depressive Disorder - Single Episode,410
+F324,Major Depressive Disorder - Single Episode,263
+F325,Major Depressive Disorder - Single Episode,438
+F328,Major Depressive Disorder - Single Episode,431
+F329,Major Depressive Disorder - Single Episode,5207
+F32A,Major Depressive Disorder - Single Episode,15992
+F301,Manic Episode,5
+F302,Manic Episode,9
+F304,Manic Episode,7
+F308,Manic Episode,13
+F309,Manic Episode,60
+F70,Mild Intellectual Disability,255
+F71,Moderate Intellectual Disability,87
+F015,Neurocognitive Disorders (Dementia),294
+F01A,Neurocognitive Disorders (Dementia),53
+F01B,Neurocognitive Disorders (Dementia),85
+F01C,Neurocognitive Disorders (Dementia),25
+F172,Nicotine Dependence,17711
+F42,Obsessive-Compulsive Disorder,1
+F422,Obsessive-Compulsive Disorder,163
+F423,Obsessive-Compulsive Disorder,61
+F424,Obsessive-Compulsive Disorder,102
+F428,Obsessive-Compulsive Disorder,100
+F429,Obsessive-Compulsive Disorder,923
+F111,Opioid-Related Disorders,1149
+F112,Opioid-Related Disorders,7423
+F119,Opioid-Related Disorders,609
+F980,Other Behavioral/Emotional Disorders of Childhood,33
+F981,Other Behavioral/Emotional Disorders of Childhood,17
+F982,Other Behavioral/Emotional Disorders of Childhood,6
+F983,Other Behavioral/Emotional Disorders of Childhood,34
+F984,Other Behavioral/Emotional Disorders of Childhood,32
+F985,Other Behavioral/Emotional Disorders of Childhood,10
+F988,Other Behavioral/Emotional Disorders of Childhood,235
+F989,Other Behavioral/Emotional Disorders of Childhood,335
+F88,Other Developmental Disorders,383
+F681,Other Disorders of Adult Personality,8
+F688,Other Disorders of Adult Personality,6
+F78,Other Intellectual Disability,1
+F78A,Other Intellectual Disability,3
+F060,Other Mental Disorders Due to Medical,2
+F061,Other Mental Disorders Due to Medical,18
+F062,Other Mental Disorders Due to Medical,3
+F063,Other Mental Disorders Due to Medical,237
+F064,Other Mental Disorders Due to Medical,140
+F067,Other Mental Disorders Due to Medical,12
+F068,Other Mental Disorders Due to Medical,18
+F028,Other Mental Health,691
+F02A,Other Mental Health,63
+F02B,Other Mental Health,96
+F02C,Other Mental Health,43
+F039,Other Mental Health,1147
+F03A,Other Mental Health,81
+F03B,Other Mental Health,95
+F03C,Other Mental Health,29
+F05,Other Mental Health,20
+F481,Other Neurotic Disorders,23
+F482,Other Neurotic Disorders,14
+F488,Other Neurotic Disorders,2
+F489,Other Neurotic Disorders,133
+F28,Other Psychotic Disorder,7
+F66,Other Sexual Disorders,17
+F151,Other Stimulant-Related Disorders,1199
+F152,Other Stimulant-Related Disorders,1596
+F159,Other Stimulant-Related Disorders,260
+F191,Other Substance-Related Disorders,2000
+F192,Other Substance-Related Disorders,984
+F199,Other Substance-Related Disorders,752
+F650,Paraphilic Disorders,3
+F651,Paraphilic Disorders,1
+F652,Paraphilic Disorders,4
+F654,Paraphilic Disorders,8
+F659,Paraphilic Disorders,3
+F340,Persistent Mood Disorders,42
+F341,Persistent Mood Disorders,1328
+F348,Persistent Mood Disorders,265
+F349,Persistent Mood Disorders,14
+F070,"Personality Changes, Post-Concussion",8
+F078,"Personality Changes, Post-Concussion",198
+F079,"Personality Changes, Post-Concussion",3
+F600,Personality Disorders,23
+F601,Personality Disorders,10
+F602,Personality Disorders,79
+F603,Personality Disorders,1196
+F604,Personality Disorders,11
+F605,Personality Disorders,51
+F606,Personality Disorders,17
+F607,Personality Disorders,56
+F608,Personality Disorders,33
+F609,Personality Disorders,328
+F840,Pervasive Developmental Disorders (Autism),1783
+F842,Pervasive Developmental Disorders (Autism),6
+F843,Pervasive Developmental Disorders (Autism),54
+F845,Pervasive Developmental Disorders (Autism),408
+F848,Pervasive Developmental Disorders (Autism),3
+F849,Pervasive Developmental Disorders (Autism),1036
+F400,Phobic Anxiety Disorders,657
+F401,Phobic Anxiety Disorders,980
+F402,Phobic Anxiety Disorders,459
+F408,Phobic Anxiety Disorders,17
+F409,Phobic Anxiety Disorders,132
+F530,Postpartum Depression,484
+F531,Postpartum Depression,1
+F73,Profound Intellectual Disability,15
+F54,Psychological Factors,71
+F430,Reaction to Severe Stress,482
+F431,Reaction to Severe Stress,11920
+F432,Reaction to Severe Stress,8717
+F438,Reaction to Severe Stress,212
+F439,Reaction to Severe Stress,906
+F250,Schizoaffective Disorder,1316
+F251,Schizoaffective Disorder,546
+F258,Schizoaffective Disorder,112
+F259,Schizoaffective Disorder,981
+F200,Schizophrenia Spectrum Disorders,855
+F201,Schizophrenia Spectrum Disorders,46
+F202,Schizophrenia Spectrum Disorders,17
+F203,Schizophrenia Spectrum Disorders,125
+F205,Schizophrenia Spectrum Disorders,31
+F208,Schizophrenia Spectrum Disorders,131
+F209,Schizophrenia Spectrum Disorders,2260
+F21,Schizotypal Personality Disorder,17
+F131,Sedative/Hypnotic-Related Disorders,223
+F132,Sedative/Hypnotic-Related Disorders,466
+F139,Sedative/Hypnotic-Related Disorders,38
+F72,Severe Intellectual Disability,29
+F520,Sexual Dysfunction,40
+F521,Sexual Dysfunction,10
+F522,Sexual Dysfunction,92
+F523,Sexual Dysfunction,33
+F524,Sexual Dysfunction,74
+F525,Sexual Dysfunction,1
+F526,Sexual Dysfunction,7
+F528,Sexual Dysfunction,24
+F529,Sexual Dysfunction,25
+F24,Shared Psychotic Disorder,2
+F510,Sleep Disorders,4941
+F511,Sleep Disorders,88
+F513,Sleep Disorders,57
+F514,Sleep Disorders,129
+F515,Sleep Disorders,344
+F518,Sleep Disorders,18
+F519,Sleep Disorders,18
+F440,Somatic Symptom Related Disorders,2
+F441,Somatic Symptom Related Disorders,5
+F444,Somatic Symptom Related Disorders,25
+F445,Somatic Symptom Related Disorders,117
+F446,Somatic Symptom Related Disorders,15
+F447,Somatic Symptom Related Disorders,6
+F448,Somatic Symptom Related Disorders,104
+F449,Somatic Symptom Related Disorders,132
+F450,Somatoform Disorders,39
+F451,Somatoform Disorders,20
+F452,Somatoform Disorders,170
+F454,Somatoform Disorders,74
+F458,Somatoform Disorders,179
+F459,Somatoform Disorders,65
+F82,Specific Developmental Disorder of Motor Function,309
+F810,Specific Learning Disorder,80
+F812,Specific Learning Disorder,13
+F818,Specific Learning Disorder,41
+F819,Specific Learning Disorder,885
+F800,Speech and Language Disorders,122
+F801,Speech and Language Disorders,422
+F802,Speech and Language Disorders,216
+F804,Speech and Language Disorders,11
+F808,Speech and Language Disorders,391
+F809,Speech and Language Disorders,1861
+F950,Tic Disorders,18
+F951,Tic Disorders,12
+F952,Tic Disorders,98
+F958,Tic Disorders,24
+F959,Tic Disorders,116
+F59,Unspecified Behavioral Syndrome,2
+F89,Unspecified Developmental Disorder,119
+F69,Unspecified Disorder of Adult Personality,28
+F79,Unspecified Intellectual Disability,648
+F99,Unspecified Mental Disorder,1191
+F39,Unspecified Mood Disorder,2571
+F09,Unspecified Neurocognitive Disorder,213
+F29,Unspecified Psychosis,578

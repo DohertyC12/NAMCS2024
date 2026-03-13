@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.jupyter/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data
+data/**/*.rds
+data/**/*.csv
+data/**/*.xlsx
+!data/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Conda
+.conda/
+conda-meta/
+
+# Generated outputs (already covered above, kept here for clarity)
+data/analysis_tables/NMACS_df.csv
+data/namcshc2024_cached.csv

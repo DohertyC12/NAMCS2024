@@ -1,0 +1,16 @@
+name: namcshc2024-analysis
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas>=1.5.0
+  - numpy>=1.23.0
+  - jupyter
+  - jupyterlab
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - pip
+  - pip:
+    - pyreadr>=0.4.5
